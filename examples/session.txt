@@ -1,0 +1,9 @@
+# Two asks, one bid, then an aggressive bid that crosses the spread
+SELL 1 10 101
+SELL 2 5 102
+BUY 3 4 99
+BUY 4 12 101
+BOOK
+# A market sell sweeps the bids
+MARKET SELL 5 20
+BOOK
